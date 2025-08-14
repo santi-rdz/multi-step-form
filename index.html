@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="output.css" />
+    <script type="module" src="scripts/controller.js" defer></script>
+    <title>Frontend Mentor | Multi-step form</title>
+  </head>
+  <body class="font-ubuntu-normal min-h-dvh bg-blue-100 pb-32 md:flex md:items-center md:justify-center">
+    <main
+      class="app md:my-container grid grid-cols-1 md:grid-cols-[auto_1fr] md:gap-6 md:rounded-2xl md:bg-white md:p-4 md:shadow-2xl lg:grid-cols-[45fr_100fr] lg:gap-16"
+    >
+      <aside
+        class="step-tracker flex h-52 w-full justify-center overflow-hidden bg-cover bg-no-repeat pt-10 md:h-auto md:justify-start md:rounded-lg md:px-6"
+      >
+        <ul class="steps flex gap-4 md:flex-col md:gap-8">
+          <li
+            data-step="0"
+            class="animate-reveal-rigth step active items-center gap-4 md:flex"
+            style="animation-delay: 0ms"
+          >
+            <span
+              class="font-ubuntu-bold flex size-9 items-center justify-center rounded-full border text-white active:border-0 active:bg-blue-200 active:text-blue-950"
+              >1</span
+            >
+
+            <div class="hidden uppercase md:block">
+              <p class="txt-4 text-blue-300">Step 1</p>
+              <p class="font-ubuntu-bold text-sm tracking-[1px] text-white">your info</p>
+            </div>
+          </li>
+          <li data-step="1" class="animate-reveal-rigth step items-center gap-4 md:flex" style="animation-delay: 200ms">
+            <span
+              class="font-ubuntu-bold flex size-9 items-center justify-center rounded-full border text-white active:border-0 active:bg-blue-200 active:text-blue-950"
+              >2</span
+            >
+
+            <div class="hidden uppercase md:block">
+              <p class="txt-4 text-blue-300">Step 2</p>
+              <p class="font-ubuntu-bold text-sm tracking-[1px] text-white">Select plan</p>
+            </div>
+          </li>
+          <li data-step="2" class="animate-reveal-rigth step items-center gap-4 md:flex" style="animation-delay: 400ms">
+            <span
+              class="font-ubuntu-bold flex size-9 items-center justify-center rounded-full border text-white active:border-0 active:bg-blue-200 active:text-blue-950"
+              >3</span
+            >
+
+            <div class="hidden uppercase md:block">
+              <p class="txt-4 text-blue-300">Step 3</p>
+              <p class="font-ubuntu-bold text-sm tracking-[1px] text-white">add-ons</p>
+            </div>
+          </li>
+          <li data-step="3" class="animate-reveal-rigth step items-center gap-4 md:flex" style="animation-delay: 600ms">
+            <span
+              class="font-ubuntu-bold flex size-9 items-center justify-center rounded-full border text-white active:border-0 active:bg-blue-200 active:text-blue-950"
+              >4</span
+            >
+
+            <div class="hidden uppercase md:block">
+              <p class="txt-4 text-blue-300">Step 4</p>
+              <p class="font-ubuntu-bold text-sm tracking-[1px] text-white">summary</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+      <section
+        class="step-content my-container -mt-20 flex flex-col rounded-xl bg-white px-6 py-8 shadow-2xl md:mt-0 md:min-h-[600px] md:w-full md:py-6 md:pr-12 md:pb-4 md:shadow-none lg:pr-20 [&_form]:grow"
+      ></section>
+    </main>
+  </body>
+</html>
